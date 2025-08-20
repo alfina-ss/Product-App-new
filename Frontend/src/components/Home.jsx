@@ -90,7 +90,7 @@ console.log(err)
                              {token && (
               <>
                             <Button variant="contained"onClick={()=>updatepro(pro)} style={{ backgroundColor: "seagreen" }}>EDIT</Button>
-                            <Button variant="contained" onClick={()=>deletepro(pro._id)} style={{ backgroundColor: "palevioletred " }}>DELETE</Button>
+                            <Button variant="contained" onClick={()=>deletepro(pro._id)} style={{ backgroundColor: "seagreen" }}>DELETE</Button>
                             </>
                              )}
                         </div>

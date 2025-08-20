@@ -18,7 +18,7 @@ const Navbar = () => {
   return (
     <div>
       <Box sx={{ flexGrow: 1 }}>
-        <AppBar position="static" style={{ backgroundColor: "purple" }}>
+        <AppBar position="static" style={{ backgroundColor: "seagreen" }}>
           <Toolbar>
             <IconButton
               size="large"
@@ -30,7 +30,7 @@ const Navbar = () => {
 
             </IconButton>
             <Typography variant="h6" component="div" sx={{ flexGrow: 1 }}>
-              BEAUTY STORE🩰
+              Product App
             </Typography>
             <Link to='/'><Button color="inherit" style={{ color: "white" }}>HOME</Button></Link>
             {!token &&(

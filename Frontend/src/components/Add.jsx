@@ -62,7 +62,7 @@ const Add = () => {
 
   return (
     <div style={{ textAlign: "center", marginTop: "50px" }}>
-      <h2 style={{ color: "palevioletred" }}>ADD PRODUCT</h2>
+      <h2 style={{ color: "seagreen" }}>ADD PRODUCT</h2>
       <Box
         component="form"
         onSubmit={submitValue}
@@ -97,7 +97,7 @@ const Add = () => {
           value={form.imageUrl}
           onChange={(e) => setForm({ ...form, imageUrl: e.target.value })}
           variant="outlined" /><br /><br />
-        <Button variant="contained" type='submit' style={{ backgroundColor: "palevioletred", height: "50px" }}>ADD PRODUCT</Button>
+        <Button variant="contained" type='submit' style={{ backgroundColor: "seagreen", height: "50px" }}>ADD PRODUCT</Button>
       </Box>
 
     </div>

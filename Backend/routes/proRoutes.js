@@ -28,7 +28,7 @@ router.get('/', async (req, res) => {
         res.status(400).send("failed to fetch products....")
     }
 })
-router.post('/add',verifyToken, async (req, res) => {
+router.post('/add', async (req, res) => {
     try {
         const newPro = new promodels(req.body)
         await newPro.save()

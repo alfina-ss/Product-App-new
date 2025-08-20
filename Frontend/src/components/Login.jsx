@@ -34,7 +34,7 @@ const [form, setForm] = useState({
   }
   return (
     <div style={{ textAlign: "center", marginTop: "5rem" }}>
-      <h2 style={{ color: "palevioletred" }}>LOGIN</h2>
+      <h2 style={{ color: "seagreen" }}>LOGIN</h2>
       <Box
         component="form"
         onSubmit={submitValue}
@@ -60,7 +60,7 @@ const [form, setForm] = useState({
           required
         /><br></br>
 
-        <Button variant="contained" type='submit' style={{ backgroundColor: "palevioletred", marginTop: "10px" }}>Login</Button>
+        <Button variant="contained" type='submit' style={{ backgroundColor: "seagreen", marginTop: "10px" }}>Login</Button>
       </Box>
     </div>
   )
